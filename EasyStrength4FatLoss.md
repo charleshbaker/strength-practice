@@ -4,9 +4,9 @@
 ## me so long to run this program again...
 ##
 ## Forty workouts, 5 exercises 3 sets of 3 reps, or 5 sets of 2, or 2 sets of 5:
-## 1) Loaded carry 2) Vertical press 3) Vertical pull 4) Hinge 5) Ab Wheel. Then 
-## take a 30-60 minute walk. Start way lighter than you think you should.
-## Add weight when it feels easy.
+## 1) Loaded carry 2) Vertical press 3) Vertical pull 4) Deadlift variation 5) 
+## Ab Wheel. Then take a 30-60 minute walk. Start way lighter than you think 
+## you should. Add weight when it feels easy.
 ##
 # ##############################################################################
 
