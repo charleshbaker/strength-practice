@@ -10,9 +10,19 @@
 ##
 # ##############################################################################
 
+## 20261130
+
+- 1835 ET 
+  - 1 Min. Mobility
+    - Hang from bar 1x30secs, wide, overhand grip
+    - Door knob squat 1x30 secs
+
+- 1406 ET
+  - 0:41:41 walk, 1.94 km
+
 ## 20261129
 
-- 1031 EDT
+- 1031 ET
   - Easy Strength for Fat Loss (ES4FL 02/40)
     - Warm Up
       - 1 Min. Mobility
@@ -27,11 +37,19 @@
   - Assisted Pull Ups 3x5
   - Snatch Grip Deadlift 3x3x115#
   - Ab Wheel 1x5
-  - 1:05:27 minute walk, 3.22km
+  - 1:05:27 walk, 3.22km
+
+
+## 20261128
+
+- 2030 ET 
+  - 1 Min. Mobility
+    - Hang from bar 1x30secs, medium, parallel grip
+    - Door knob squat 1x30 secs
 
 ## 20261127
 
-- 1045 EDT
+- 1045 ET
   - Easy Strength for Fat Loss (ES4FL 01/40)
     - Warm Up
       - 1 Min. Mobility
