@@ -10,6 +10,26 @@
 ##
 # ##############################################################################
 
+## 20261205
+
+- 1307 ET
+  - Easy Strength for Fat Loss (ES4FL 05/40)
+    - Warm Up
+      - 1 Min. Mobility
+        - Hang from bar 1x30secs, wide, overhand grip
+        - Door knob squat 1x30 secs
+      - Kettlbell Halo 1x5x25# each direction
+      - Broomstick Halo 1x5 each direction
+      - Broomstick dislocations 1x5
+    - Suitecase Carry 1x53# kettlebell
+      - Left hand to the end of the driveway 
+      - Right hand back
+    - Barbell Clean-Press-Press-Press 3x3x85#
+    - Assisted Pull Ups 3x3
+    - Snatch Grip Deadlift 3x3x145#
+    - Ab Wheel 1x6
+    - 0:59:31 walk, 3.27km, 1 hill backwards
+
 ## 20261203
 
 - 1307 ET
@@ -24,10 +44,10 @@
     - Farmer Carry 2x44# kettlebell
       - to the end of the driveway and back, 1 stop at the end of driveway
     - Barbell Clean-Press-Press-Press 3x3x80#
-    - Assisted Pull Ups 3x5
+    - Assisted Pull Ups 3x3
     - Snatch Grip Deadlift 3x3x135#
     - Ab Wheel 1x6
-    - 0:59:44 walk, 3.22km
+    - 0:59:44 walk, 3.22km, 1 hill backwards
 
 ## 20261201
 
@@ -44,10 +64,10 @@
       - Right hand: Kettlebell overhead to end of drive, rack position back to kettlbell rack, suitcase carry to end of drive
       - Left hand: Kettlebell overhead back to kettlbell rack, rack position back to end of drive, suitcase carry back to kettlebell rack
     - Barbell Clean-Press-Press-Press 3x3x75#
-    - Assisted Pull Ups 3x5
+    - Assisted Pull Ups 3x3
     - Snatch Grip Deadlift 3x3x125#
     - Ab Wheel 1x5
-    - 1:00:08 walk, 3.27km
+    - 1:00:08 walk, 3.27km, 1 hill backwards
 
 ## 20261130
 
@@ -57,7 +77,7 @@
     - Door knob squat 1x30 secs
 
 - 1406 ET
-  - 0:41:41 walk, 1.94 km
+  - 0:41:41 walk, 1.94 km, 1 hill backwards
 
 ## 20261129
 
@@ -73,10 +93,10 @@
     - Broomstick Halo 1x5 each direction
     - Broomstick dislocations 1x5
   - Barbell Clean-Press-Press-Press 3x3x70#
-  - Assisted Pull Ups 3x5
+  - Assisted Pull Ups 3x3
   - Snatch Grip Deadlift 3x3x120#
   - Ab Wheel 1x5
-  - 1:05:27 walk, 3.22km
+  - 1:05:27 walk, 3.22km, 1 hill backwards
 
 
 ## 20261128
@@ -100,8 +120,8 @@
     - Farmer Carry 2x44# kettlebell
       - to the end of the driveway and back, 3 stops
     - Barbell Clean-Press-Press-Press 3x3x65#
-    - Assisted Pull Ups 3x5
+    - Assisted Pull Ups 3x3
     - Snatch Grip Deadlift 3x3x115#
     - Ab Wheel 1x5
-    - 1:03:30 minute walk, 3.27km
+    - 1:03:30 minute walk, 3.27km, 1 hill backwards
 
