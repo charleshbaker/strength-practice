@@ -10,6 +10,20 @@
 ##
 # ##############################################################################
 
+## 20261206
+
+- 1114 ET 
+  - 1 Min. Mobility
+    - Hang from bar 1x30secs, medium, parallel grip
+    - Door knob squat 1x30 secs
+  - Original Strength Resets
+    - Deep Breathing
+    - Nodding
+    - Rolling
+    - Rocking
+    - Crawling
+  - Unloaded Turkish Getup 1 left, 1 right
+
 ## 20261205
 
 - 1321 ET
