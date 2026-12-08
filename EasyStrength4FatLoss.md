@@ -10,6 +10,28 @@
 ##
 # ##############################################################################
 
+## 20261208
+
+- 1321 ET
+  - Easy Strength for Fat Loss (ES4FL 06/40)
+    - Warm Up
+      - 1 Min. Mobility
+        - Hang from bar 1x30secs, wide, overhand grip
+        - Door knob squat 1x30 secs
+      - Kettlbell Halo 1x5x25# each direction
+      - Broomstick Halo 1x5 each direction
+      - Broomstick dislocations 1x5
+      - Kettlebell Press 1x5x25# R,L
+    - Barbell Clean-Press-Press-Press 3x3x90#
+    - Assisted Pull Ups 3x3
+    - Snatch Grip Deadlift 3x3x150#
+    - Ab Wheel 1x7
+    - Cook Drill 1x35# kettlebell 
+      - Right hand: Kettlebell overhead to end of drive, rack position back to kettlbell rack, suitcase carry to end of drive
+      - Left hand: Kettlebell overhead back to kettlbell rack, rack position back to end of drive, suitcase carry back to kettlebell rack
+      - had to take some breaks here and there
+    - 1:02:42 walk, 3.23km, 1 hill backwards
+
 ## 20261206
 
 - 1114 ET 
