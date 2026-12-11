@@ -10,6 +10,20 @@
 ##
 # ##############################################################################
 
+## 20261210
+
+- 1900 ET 
+  - Original Strength Resets
+    - Deep Breathing
+    - Nodding
+    - Rolling
+    - Rocking
+    - Crawling
+  - Unloaded Turkish Getup 1 left, 1 right
+  - 1 Min. Mobility
+    - Hang from bar 1x30secs, medium, parallel grip
+    - Door knob squat 1x30 secs
+
 ## 20261208
 
 - 1321 ET
