@@ -10,6 +10,21 @@
 ##
 # ##############################################################################
 
+## 20261220
+
+- 1125 ET 
+  - 1 Min. Mobility
+    - Hang from bar 1x30secs, narrow, underhand grip
+    - Door knob squat 1x30 secs
+  - Original Strength Resets
+    - Deep Breathing
+    - Nodding
+    - Rolling
+    - Rocking
+    - Crawling
+  - Unloaded Turkish Getup 1 left, 1 right
+  - 0:35:12 walk, 1.70km, 1 hill backwards
+
 ## 20261219
 
 - 1144 ET
