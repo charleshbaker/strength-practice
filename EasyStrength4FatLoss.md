@@ -12,7 +12,7 @@
 
 ## 20261223
 
-- 1749 ET
+- 1525 ET
   - Easy Strength for Fat Loss (ES4FL 09/40)
     - Warm Up
       - 1 Min. Mobility
