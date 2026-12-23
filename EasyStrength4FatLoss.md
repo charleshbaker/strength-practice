@@ -24,7 +24,6 @@
       - Each position, carry from one end of the gym to the other
       - Right hand: Kettlebell overhead, rack position, suitcase carry
       - Left hand: Kettlebell overhead, rack position, suitcase carry
-      - had to take some breaks here and there
     - Barbell Clean-Press-Press-Press 3x3x105#
     - Assisted Pull Up Machine 3x3 (125# offset)
     - Snatch Grip Deadlift 3x3x185#
