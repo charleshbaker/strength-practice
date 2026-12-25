@@ -13,6 +13,36 @@
 ## 20261223
 
 - 1525 ET
+  - Easy Strength for Fat Loss (ES4FL 10/40)
+    - Warm Up
+      - 1 Min. Mobility
+        - Hang from bar 1x30secs, narrow, underhand grip
+        - Door knob squat 1x30 secs
+      - Broomstick Halo 1x5 each direction
+      - Broomstick dislocations 1x5
+      - Kettlbell Halo 1x5x35# each direction
+      - Kettlebell Press 1x5x25#, 1x3x35 R,L
+    - Farmer carry 2x67# kettlebells
+      - To the end of the driveway, 1 minute rest, then back to kettlebell rack with a pause just outside the carport
+    - Barbell Clean-Press-Press-Press 3x3x105#
+    - Assisted Pull 3x3 
+    - Snatch Grip Deadlift 3x3,2,2x185# struggling w/ grip in gloves, training outside in the cold
+    - Ab Wheel 1x7
+    - 0:40:45 walk, 2.19km, 1 long hill backwards
+
+## 20261224
+
+- 2124 ET
+  - 1 Min. Mobility
+    - Hang from bar 1x30secs, medium, parallel grip
+    - Door knob squat 1x30 secs
+
+- 1611 ET
+  - Walk 0:35:00, 1.71km, 1 hill backwards
+
+## 20261223
+
+- 1525 ET
   - Easy Strength for Fat Loss (ES4FL 09/40)
     - Warm Up
       - 1 Min. Mobility
