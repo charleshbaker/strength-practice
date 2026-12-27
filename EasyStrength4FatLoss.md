@@ -10,6 +10,23 @@
 ##
 # ##############################################################################
 
+## 20261227
+
+- 1140 ET
+  - Easy Strength for Fat Loss (ES4FL 11/40)
+    - Warm Up
+      - 5 Min. assault bike
+      - 1 Min. Mobility
+        - Hang from bar 1x30secs, medium, parallel grip
+        - Door knob squat 1x30 secs
+    - Farmer carry 2x70# kettlebells
+      - around the gym
+    - Barbell Clean-Press-Press-Press 2x5x85#
+    - Machine Assisted Pull 2x5 (140# offset)
+    - Snatch Grip Deadlift 2x5x155# 
+    - Ab Wheel 1x7
+    - 0:32:03 walk, 2.17km, treadmill
+
 ## 20261226
 
 - 1144 ET
