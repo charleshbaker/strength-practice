@@ -40,7 +40,7 @@ git add ${HOME}/strength-practice/.
 
 git status
 
-git commit --message "abf ${cur_date}"
+git commit --message "${modded} ${cur_date}"
 
 date
 
