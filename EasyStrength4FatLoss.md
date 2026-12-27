@@ -17,7 +17,7 @@
 
 - 1042 ET
   - 1 Min. Mobility
-    - Hang from bar 1x30secs, narrow, underhand grip
+    - Hang from bar 1x30secs, wide, overhand grip
     - Door knob squat 1x30 secs
 
 ## 20261225
