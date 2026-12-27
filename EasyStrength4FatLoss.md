@@ -10,6 +10,16 @@
 ##
 # ##############################################################################
 
+## 20261226
+
+- 1144 ET
+  - 1:19:39, 4.29km at Conestee Park w/ Laura
+
+- 1042 ET
+  - 1 Min. Mobility
+    - Hang from bar 1x30secs, narrow, underhand grip
+    - Door knob squat 1x30 secs
+
 ## 20261225
 
 - 1525 ET
