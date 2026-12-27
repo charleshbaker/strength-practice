@@ -34,13 +34,15 @@ modded=$(find ${HOME}/chb-basb/02-Areas/Personal/Health -mtime -1 -type f)
 
 cp -p ${modded} ${HOME}/strength-practice/
 
+file_name=$(echo ${modded} | awk 'BEGIN { FS = "/" } ; { print $8 }' | awk 'BEGIN { FS = "." } ; { print $1 }')
+
 git status
 
 git add ${HOME}/strength-practice/.
 
 git status
 
-git commit --message "${modded} ${cur_date}"
+git commit --message "${file_name} ${cur_date}"
 
 date
 
