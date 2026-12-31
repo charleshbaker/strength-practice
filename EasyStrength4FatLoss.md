@@ -10,6 +10,16 @@
 ##
 # ##############################################################################
 
+## 20261230
+
+- 2136 ET
+  - 1 Min. Mobility
+    - Hang from bar 1x30secs, wide, overhand grip
+    - Door knob squat 1x30 secs
+
+- 1607 ET
+  - 0:33:09 walk, 1.68km
+
 ## 20261229
 
 - 1140 ET
@@ -34,7 +44,7 @@
 ## 20261228
 
 - 1508 ET
-  - 0:31:46, 1.66km, 10lb backpack 
+  - 0:31:46 walk, 1.66km, 10lb backpack 
 
 ## 20261227
 
@@ -56,7 +66,7 @@
 ## 20261226
 
 - 1144 ET
-  - 1:19:39, 4.29km at Conestee Park w/ Laura
+  - 1:19:39 walk, 4.29km at Conestee Park w/ Laura
 
 - 1042 ET
   - 1 Min. Mobility
