@@ -10,6 +10,27 @@
 ##
 # ##############################################################################
 
+## 20261231
+
+- 1409 ET
+  - Easy Strength for Fat Loss (ES4FL 13/40)
+    - Warm Up
+      - 5 Min. assault bike
+      - 1 Min. Mobility
+        - Hang from bar 1x30secs, medium, parallel grip
+        - Door knob squat 1x30 secs
+      - pvc halo 5 reps each way
+      - pvc shoulder dislocations 5 reps
+      - kettlebell halo 5x35# each way
+      - kettlbell press 5x25 R,L
+    - Cook drill 35# kettlebell R,L
+      - length of the gym in each position (overhead, rack, suitcase) R,L
+    - Barbell Clean-Press-Press-Press 1x10x65#
+    - Machine Assisted Pull 1x10 (155# offset)
+    - Snatch Grip Deadlift 1x10x135#
+    - Ab Wheel 1x8
+    - 0:31:46 walk, 1.87km, treadmill
+
 ## 20261230
 
 - 2136 ET
